@@ -1,0 +1,118 @@
+{
+  "common": {
+    "appName": "MedReport",
+    "tagline": "Understand your medical reports, clearly and safely.",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "download": "Download",
+    "upload": "Upload",
+    "or": "or"
+  },
+  "disclaimer": {
+    "short": "For informational purposes only. Not a substitute for professional medical advice.",
+    "full": "The information provided by MedReport is for general informational purposes only and does not constitute medical advice, diagnosis, or treatment. Always seek the guidance of your doctor or a qualified health professional with any questions you may have regarding your health."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "cases": "My Cases",
+    "upload": "Upload Report",
+    "settings": "Settings",
+    "logout": "Sign Out"
+  },
+  "auth": {
+    "login": "Sign In",
+    "signup": "Sign Up",
+    "email": "Email address",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginSuccess": "Welcome back!",
+    "loginError": "Invalid email or password"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "recentCases": "Recent Cases",
+    "noCases": "No cases yet",
+    "noCasesDesc": "Upload a medical report to get started",
+    "createCase": "Create a case",
+    "totalCases": "Total Cases",
+    "totalReports": "Total Reports",
+    "pendingReports": "Processing"
+  },
+  "cases": {
+    "new": "New Case",
+    "title": "Case Title",
+    "titlePlaceholder": "e.g. Annual blood work 2025",
+    "notes": "Notes",
+    "notesPlaceholder": "Any context you'd like to add...",
+    "status": "Status",
+    "active": "Active",
+    "archived": "Archived",
+    "created": "Created",
+    "reports": "Reports",
+    "noReports": "No reports in this case",
+    "addReport": "Add Report",
+    "downloadPdf": "Download PDF Summary",
+    "deleteCase": "Delete Case",
+    "caseCreated": "Case created successfully",
+    "caseSaved": "Case saved"
+  },
+  "upload": {
+    "title": "Upload Medical Report",
+    "description": "Upload a blood test, scan report, or any medical document for a plain-language explanation.",
+    "dropzone": "Drop your file here, or click to browse",
+    "dropzoneActive": "Drop to upload",
+    "formats": "Supports PDF, JPG, PNG, TIFF — up to 20 MB",
+    "selectCase": "Add to case (optional)",
+    "noCase": "No case — just explain",
+    "uploading": "Uploading...",
+    "processing": "AI is reading your report...",
+    "ready": "Explanation ready",
+    "failed": "Processing failed",
+    "retryExplain": "Retry explanation",
+    "sizeError": "File must be under 20 MB",
+    "typeError": "Only PDF, JPG, PNG, and TIFF files are accepted"
+  },
+  "report": {
+    "explanation": "Explanation",
+    "fields": "Results Breakdown",
+    "fieldName": "Test",
+    "fieldValue": "Value",
+    "fieldRange": "Reference Range",
+    "fieldStatus": "Status",
+    "fieldNote": "What it means",
+    "status": {
+      "normal": "Normal",
+      "high": "High",
+      "low": "Low",
+      "abnormal": "Abnormal",
+      "unknown": "—"
+    },
+    "whatToDiscuss": "Things to discuss with your doctor",
+    "glossary": "Medical terms explained",
+    "humanReview": "This report has been flagged for human review. A team member will follow up shortly."
+  },
+  "questions": {
+    "title": "Ask a follow-up question",
+    "placeholder": "e.g. What does a high creatinine level mean?",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "noQuestions": "No questions yet. Ask anything about this case.",
+    "disclaimer": "Answers are informational only."
+  },
+  "whatsapp": {
+    "greeting": "Hello! I'm MedReport's assistant. I can help answer general questions about your reports. For account support, type HELP.",
+    "unsupported": "I can only process text messages here. Please visit the app to upload reports.",
+    "fallback": "I'm sorry, I couldn't process your message. Please try again or visit the app."
+  }
+}
